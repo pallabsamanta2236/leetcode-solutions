@@ -111,6 +111,7 @@
 | [0596-classes-with-at-least-5-students](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Easy/0596-classes-with-at-least-5-students/) | Easy |
 | [0608-tree-node](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Medium/0608-tree-node/) | Medium |
 | [0620-not-boring-movies](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Easy/0620-not-boring-movies/) | Easy |
+| [1070-product-sales-analysis-iii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Medium/1070-product-sales-analysis-iii/) | Medium |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Easy/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Medium/1193-monthly-transactions-i/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/MySQL/Medium/1204-last-person-to-fit-in-the-bus/) | Medium |
