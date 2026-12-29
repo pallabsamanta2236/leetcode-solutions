@@ -84,6 +84,7 @@
 | [0168-excel-sheet-column-title](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0171-excel-sheet-column-number/) | Easy |
 | [0179-largest-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0179-largest-number/) | Medium |
+| [0344-reverse-string](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0344-reverse-string/) | Easy |
 | [0389-find-the-difference](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0389-find-the-difference/) | Easy |
 | [0412-fizz-buzz](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0412-fizz-buzz/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0678-valid-parenthesis-string/) | Medium |
@@ -129,6 +130,7 @@
 | [0042-trapping-rain-water](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Hard/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0202-happy-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0202-happy-number/) | Easy |
+| [0344-reverse-string](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0680-valid-palindrome-ii/) | Easy |
