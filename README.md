@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Hard/0042-trapping-rain-water/) | Hard |
 | [0066-plus-one](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0066-plus-one/) | Easy |
+| [0088-merge-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0137-single-number-ii/) | Medium |
@@ -130,6 +131,7 @@
 | [0005-longest-palindromic-substring](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Hard/0042-trapping-rain-water/) | Hard |
+| [0088-merge-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0202-happy-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0344-reverse-string/) | Easy |
@@ -161,6 +163,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0015-3sum/) | Medium |
+| [0088-merge-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0164-maximum-gap](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0164-maximum-gap/) | Medium |
 | [0179-largest-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0179-largest-number/) | Medium |
 | [0217-contains-duplicate](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0217-contains-duplicate/) | Easy |
