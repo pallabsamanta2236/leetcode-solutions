@@ -27,6 +27,7 @@
 | [1929-concatenation-of-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2133-check-if-every-row-and-column-contains-all-numbers/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/3644-maximum-k-to-sort-a-permutation/) | Medium |
 ## Simulation
@@ -141,6 +142,7 @@
 | [0680-valid-palindrome-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0680-valid-palindrome-ii/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,6 +157,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0540-single-element-in-a-sorted-array/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +176,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
