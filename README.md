@@ -14,6 +14,7 @@
 | [0136-single-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0137-single-number-ii/) | Medium |
 | [0164-maximum-gap](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0164-maximum-gap/) | Medium |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0179-largest-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0179-largest-number/) | Medium |
 | [0217-contains-duplicate](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0217-contains-duplicate/) | Easy |
 | [0260-single-number-iii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0260-single-number-iii/) | Medium |
@@ -134,6 +135,7 @@
 | [0042-trapping-rain-water](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Hard/0042-trapping-rain-water/) | Hard |
 | [0088-merge-sorted-array](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0202-happy-number](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0202-happy-number/) | Easy |
 | [0344-reverse-string](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0349-intersection-of-two-arrays/) | Easy |
@@ -151,6 +153,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Hard/0004-median-of-two-sorted-arrays/) | Hard |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Medium/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0367-valid-perfect-square](https://github.com/pallabsamanta2236/leetcode-solutions/tree/main/Java/Easy/0367-valid-perfect-square/) | Easy |
